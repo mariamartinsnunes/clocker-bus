@@ -16,7 +16,9 @@
 
 ## 📌 Sobre o Projeto
 
-O **Clocker Bus** facilita o dia a dia de estudantes que utilizam o transporte público para ir às principais instituições de ensino de Araraquara (**IFSP, UNESP, UNIARA, UNIP e FATEC**). A aplicação oferece busca de linhas, filtros por faculdade, mapa interativo com rastreamento de GPS em tempo real, além de áreas separadas para **passageiros** e **motoristas**.
+Este projeto foi desenvolvido para as disciplinas de **IHCO (Interação Humano-Computador)** e **VVET (Verificação, Validação e Teste de Software)**. O site tem como objetivo facilitar a rotina de estudantes que usam transporte público diariamente em Araraquara (**IFSP, UNESP, UNIARA, UNIP e FATEC**).
+
+A aplicação oferece busca de linhas, filtros por faculdade, mapa interativo com rastreamento de GPS em tempo real, além de áreas separadas para **passageiros** e **motoristas**, com foco em usabilidade, acessibilidade e testes automatizados.
 
 ---
 
@@ -67,7 +69,7 @@ clocker-bus/
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/mariamartinsnunes/clocker-bus.git
+   git clone [https://github.com/mariamartinsnunes/clocker-bus.git](https://github.com/mariamartinsnunes/clocker-bus.git)
    ```
 2. Entre na pasta do projeto:
    ```bash
@@ -95,6 +97,15 @@ npm test
 
 ---
 
+## 👥 Equipe
+
+- **Lauane Alves Santana** · [GitHub](https://github.com/lauanesantana)
+- **Maria Luiza Martins Nunes** · [GitHub](https://github.com/mariamartinsnunes)
+- **Murilo Otávio Marquesini** · [GitHub](https://github.com/murilomarquesini)
+- **Sarah Marques Pendenza** · [GitHub](https://github.com/Sarahmp25)
+
+---
+
 <div align="center">
-  Feito com 💻 por <a href="[https://github.com/mariamartinsnunes](https://github.com/mariamartinsnunes)">Maria Luiza Martins Nunes</a>
+  Desenvolvido para as disciplinas de IHCO e VVET
 </div>
