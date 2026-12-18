@@ -1,0 +1,61 @@
+<div align="center">
+
+# 🚌 Clocker Bus
+
+**Sistema web para consulta, acompanhamento e gerenciamento de rotas de ônibus universitárias em Araraquara - SP.**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+
+</div>
+
+---
+
+## 📌 Sobre o Projeto
+
+O **Clocker Bus** facilita o dia a dia de estudantes que utilizam o transporte público para ir às principais instituições de ensino de Araraquara (**IFSP, UNESP, UNIARA, UNIP e FATEC**). A aplicação oferece busca de linhas, filtros por faculdade, mapa interativo com rastreamento de GPS em tempo real, além de áreas separadas para **passageiros** e **motoristas**.
+
+---
+
+## ✨ Funcionalidades
+
+### 👤 Passageiro
+- **Busca e filtros inteligentes:** encontre linhas por nome, ponto de parada ou filtre diretamente por faculdade.
+- **Mapa interativo:** visualização dos polos universitários via **Leaflet** e acompanhamento do ônibus em tempo real via **Socket.io**.
+- **Itinerários personalizados:** adicione e gerencie trajetos organizados por turno (Manhã, Tarde e Noite), com validação de horário e lista de paradas.
+- **Histórico de linhas:** acesso rápido às rotas consultadas recentemente.
+- **Perfil:** cadastro, login, edição de nome/senha e seleção de avatar.
+
+### 🚍 Motorista
+- **Painel de gerenciamento:** visualização e edição de linhas e horários de saída.
+- **Controle de viagem:** iniciar ou pausar rotas com transmissão de localização (GPS) em tempo real para os passageiros.
+
+### ♿ Acessibilidade e Interface
+- **Modo Claro / Escuro** persistente via `localStorage`.
+- **Ajuste de tamanho de fonte** (de 50% a 150%).
+
+---
+
+## 📂 Estrutura do Projeto
+
+```text
+clocker-bus/
+├── css/                # Estilos e temas da aplicação
+├── html/               # Páginas secundárias (login, cadastro, conta, motorista, etc.)
+├── imagens/            # Ícones e avatares
+├── js/                 # Lógica em JavaScript
+│   ├── auth.js         # Proteção de rotas por tipo de usuário
+│   ├── cadastro.js     # Validações e cadastro
+│   ├── configuracao.js # Tema claro/escuro e tamanho de fonte
+│   ├── conta.js        # Perfil e edição de dados
+│   ├── gerenciarRotas.js # Painel do motorista e envio de GPS
+│   ├── historico.js    # Histórico de linhas acessadas
+│   ├── itinerarios.js  # Itinerários por turno
+│   ├── login.js        # Autenticação
+│   ├── menu.js         # Controle de visibilidade do menu
+│   └── principaisRotas.js # Busca, filtros, cards e mapa Leaflet
+├── index.html          # Página inicial
+└── package.json        # Dependências e scripts de teste (Jest)
