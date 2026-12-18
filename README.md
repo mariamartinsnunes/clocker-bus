@@ -59,3 +59,42 @@ clocker-bus/
 │   └── principaisRotas.js # Busca, filtros, cards e mapa Leaflet
 ├── index.html          # Página inicial
 └── package.json        # Dependências e scripts de teste (Jest)
+```
+
+---
+
+## 🚀 Como Executar
+
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/mariamartinsnunes/clocker-bus.git
+   ```
+2. Entre na pasta do projeto:
+   ```bash
+   cd clocker-bus
+   ```
+3. Abra o arquivo `index.html` no navegador (ou utilize a extensão **Live Server** no VS Code).
+
+### 🧪 Executar os Testes
+
+Para rodar os testes unitários configurados com **Jest** e **jsdom**:
+
+```bash
+npm install
+npm test
+```
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- **Front-end:** HTML5, CSS3, JavaScript (ES6+), Bootstrap
+- **Mapas e Tempo Real:** Leaflet, Socket.io
+- **Testes:** Jest, jsdom
+- **Persistência (simulada):** `localStorage`
+
+---
+
+<div align="center">
+  Feito com 💻 por <a href="[https://github.com/mariamartinsnunes](https://github.com/mariamartinsnunes)">Maria Luiza Martins Nunes</a>
+</div>
